@@ -21,7 +21,7 @@
 - :computer: I'm a `competitive programmer` at [Codeforces](https://codeforces.com/profile/Shady_Mo), [Leetcode](https://leetcode.com/Shady_Mo/).
 - :trophy: 4x `ECPC` Finalist.
 - :thinking: This is [MY RESUME](./Shady_Mohamed_Elsayed.pdf).
-- :boom: You can visit [MY WEBSITE](https://shady-mo.github.io/my-design-portfolio/).
+- :boom: You can visit [MY WEBSITE](https://portfolio-shady-mos-projects.vercel.app/).
 <br>
 
 ## Contact me
